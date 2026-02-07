@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine for Angela 🥰</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        font-family: 'Segoe UI', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 25px;
+        padding: 30px;
+        width: 90%;
+        max-width: 420px;
+        text-align: center;
+        box-shadow: 0 25px 45px rgba(0,0,0,0.25);
+        position: relative;
+        z-index: 2;
+    }
+
+    h1 {
+        color: #e91e63;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #444;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .couple {
+        font-size: 75px;
+        margin: 15px 0;
+    }
+
+    .question {
+        font-size: 22px;
+        color: #d81b60;
+        font-weight: bold;
+        margin: 15px 0;
+    }
+
+    .buttons {
+        margin-top: 20px;
+    }
+
+    button {
+        padding: 12px 28px;
+        font-size: 16px;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        margin: 0 10px;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    button:hover {
+        transform: scale(1.1);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .yes {
+        background: #e91e63;
+        color: #fff;
+    }
+
+    .no {
+        background: #ddd;
+        color: #333;
+    }
+
+    .signature {
+        margin-top: 20px;
+        font-size: 13px;
+        color: #777;
+    }
+
+    .flower {
+        position: absolute;
+        font-size: 32px;
+        animation: fly 3s linear forwards;
+        pointer-events: none;
+    }
+
+    @keyframes fly {
+        0% {
+            transform: translateY(0) scale(0.6);
+            opacity: 1;
+        }
+        100% {
+            transform: translateY(-700px) scale(1.6);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Happy Valentine’s Day, Angela 🥰🌹</h1>
+    <p>
+        Angela, you are the kind of magic that turns ordinary moments  
+        into beautiful memories 💖🌸  
+        My heart couldn’t stay quiet anymore…
+    </p>
+
+    <div class="couple">👩‍❤️‍👨</div>
+
+    <div class="question">Will you be my Valentine? 💘</div>
+
+    <div class="buttons">
+        <button class="yes" onclick="showFlowers()">Yes 💖</button>
+        <button class="no" onclick="alert('🙈 Still… you’re amazing, Angela 💕')">No 😅</button>
+    </div>
+
+    <div class="signature">👑king Farhan made it☪️</div>
+</div>
+
+<script>
+function showFlowers() {
+    const flowers = ["🌹","🌸","🌺","🌷","💐","🌻","❤️","💖","💘"];
+    for (let i = 0; i < 45; i++) {
+        const flower = document.createElement("div");
+        flower.className = "flower";
+        flower.innerText = flowers[Math.floor(Math.random() * flowers.length)];
+        flower.style.left = Math.random() * window.innerWidth + "px";
+        flower.style.bottom = "0px";
+        flower.style.animationDuration = (2 + Math.random() * 2) + "s";
+        document.body.appendChild(flower);
+
+        setTimeout(() => {
+            flower.remove();
+        }, 4000);
+    }
+
+    alert("🌹 My heart is blooming because of you, Angela 💖");
+}
+</script>
+
+</body>
+</html>
